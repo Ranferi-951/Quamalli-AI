@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Canvas",
+  "description": "A sophisticated web application that transforms detailed text descriptions into stunning, high-quality images using the power of Google's Gemini API.",
+  "requestFramePermissions": []
+}
